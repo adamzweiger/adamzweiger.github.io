@@ -20,8 +20,7 @@ function Home() {
         </div>
         <div className="bio">
           <p>
-            I am an undergrad at MIT, where I've done research advised by Prof. Yoon Kim on data-efficient adaptation and long-context methods for language models. I've also worked at Cognition on RL for coding models.
-            {/* I am a Member of Technical Staff at Thinking Machines Lab. Previously, I was an undergrad at MIT, where I did research advised by Prof. Yoon Kim on data-efficient adaptation and long-context methods for language models. I've also worked at Cognition on RL for coding models. */}
+            I am a Member of Technical Staff at Thinking Machines Lab.
           </p>
         </div>
       </div>
