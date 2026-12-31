@@ -4,7 +4,6 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import Navbar from './components/Navbar'
 import Home from './components/Home'
 import Research from './components/Research'
-import Resume from './components/Resume'
 import NotFound from './components/NotFound';
 
 import './App.css'
@@ -45,7 +44,6 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/research" element={<Research />} />
-            <Route path="/resume" element={<Resume />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </div>

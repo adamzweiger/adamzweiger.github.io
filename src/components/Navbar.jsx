@@ -27,11 +27,6 @@ function Navbar({ show }) {
               Home
             </NavLink>
           </li>
-          <li className="nav-item">
-            <NavLink to="/resume" className={({ isActive }) => "nav-link" + (isActive ? " active" : "")} onClick={closeMenu}>
-              Resume
-            </NavLink>
-          </li>
         </ul>
       </div>
     </nav>
